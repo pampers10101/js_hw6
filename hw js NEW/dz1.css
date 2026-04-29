@@ -1,0 +1,28 @@
+.tabs-container {
+  display: flex;
+}
+.tabs-nav {
+  display: flex;
+  flex-direction: column;
+  margin-right: 20px;
+}
+.tab-btn {
+  padding: 10px;
+  cursor: pointer;
+  background: #eee;
+  border: 1px solid #aaa;
+  margin-bottom: 5px;
+}
+.tab-btn.active {
+  background: #ccc;
+  font-weight: bold;
+}
+.tab-panel {
+  display: none;
+  padding: 10px;
+  border: 1px solid #aaa;
+  width: 200px;
+}
+.tab-panel.active {
+  display: block;
+}
